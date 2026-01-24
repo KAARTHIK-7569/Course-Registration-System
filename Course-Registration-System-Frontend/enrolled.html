@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <script type="text/javascript" src="myscript.js"></script>
+        <title> Check for Courses Available</title>
+        <style>
+            td{
+                background-color: aliceblue;
+            } 
+            body{
+                padding: 50px;
+            }
+        </style>
+    </head>
+    <body>
+        <table align="center" style="background-color: black;"  border="1">
+            <tr align="center" style="background-color: lightblue;">
+                <th idth="100">Name</th>
+                <th width="150">Email Id</th>
+                <th width="150">CourseName</th>
+            </tr>
+            <tbody align="center" id="enrolltable"></tbody>
+        </table>
+        <script type="text/javascript">
+           window.onload=function(){
+            showenrolledcourses();
+           };
+        </script>
+    </body>
+</html>

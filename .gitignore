@@ -1,0 +1,14 @@
+# Backend (Spring Boot / Java)
+Course Backend/target/
+Course Backend/.idea/
+Course Backend/*.log
+
+# Frontend (React / Angular / Node)
+Course Frontend/node_modules/
+Course Frontend/dist/
+Course Frontend/build/
+Course Frontend/.env
+
+# Common
+.DS_Store
+.env

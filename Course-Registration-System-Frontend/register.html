@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>Register a Course</title>
+        <style>
+            body{
+                background-color:black;
+                text-align: center;
+            }
+            form{
+                margin:auto;
+                padding :20px;
+                width:400px;
+                background-color: azure;
+            }
+            input,select,button{
+                width: 90%;
+                padding: 10px;
+                margin: 10px;
+            }
+            button{
+                background-color: azure;
+                color: white;
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer;
+            }
+            button:hover{
+                background-color:white;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="color:white">Course of your choice</h1>
+        <form action="http://localhost:8080/courses/enroll" method="post">
+            <label for="name">Enter your name </label><br>
+            <input type="text" name="name"><br><br>
+            <label for="email">Enter your emailId</label><br>
+            <input type="email" name="emailId"><br><br>
+            <label for="course">Choose a course</label>
+            <select id="course" name="courseName">
+            <option value="Java Essentials">Java Essentials</option>
+            <option value="Python Fundamentals">Python Fundamentals</option>
+            <option value="Full Stack">Full Stack</option>
+            </select>
+            <br><br>
+            <button type="submit" style="color:black">Submit</button>
+        </form>
+    </body>
+</html>
